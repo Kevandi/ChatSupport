@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChatSupport.Api/ChatSupport.Api.csproj" Id="b7960f5f-6401-4c46-bd38-5165f4f72f27" />
+  <Project Path="ChatSupport.Test/ChatSupport.Test.csproj" />
+</Solution>
